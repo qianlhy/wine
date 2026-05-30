@@ -103,7 +103,7 @@
 
         <!-- 版本信息 -->
         <view class="version-info">
-            <text>鲜花铺子 v1.0.0</text>
+            <text>卡歌酒水商城 v1.0.0</text>
         </view>
     </view>
 </template>
@@ -310,7 +310,7 @@ export default {
     left: 0;
     width: 100%;
     height: 220rpx;
-    background: linear-gradient(to right, var(--primary-color), #ff9999);
+    background: linear-gradient(to right, var(--primary-color), #E85D5D);
     z-index: -1;
     border-bottom-left-radius: 30% 20rpx;
     border-bottom-right-radius: 30% 20rpx;
@@ -371,7 +371,7 @@ export default {
 }
 
 .primary-login-btn {
-    background-color: var(--primary-color, #ff6b81);
+    background-color: var(--primary-color, #C41E3A);
     color: #fff;
     font-size: 30rpx;
     width: 80%;

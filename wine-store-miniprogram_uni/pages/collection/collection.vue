@@ -229,7 +229,7 @@ export default {
     height: 80rpx;
     line-height: 80rpx;
     text-align: center;
-    background-color: var(--primary-color, #ff6b81);
+    background-color: var(--primary-color, #C41E3A);
     color: #fff;
     font-size: 30rpx;
     border-radius: 40rpx;
@@ -281,7 +281,7 @@ export default {
     height: 80rpx;
     line-height: 80rpx;
     text-align: center;
-    background-color: var(--primary-color, #ff6b81);
+    background-color: var(--primary-color, #C41E3A);
     color: #fff;
     font-size: 30rpx;
     border-radius: 40rpx;
@@ -338,7 +338,7 @@ export default {
 .current-price {
     font-size: 32rpx;
     font-weight: bold;
-    color: var(--price-color, #ff6b81);
+    color: var(--price-color, #C41E3A);
 }
 
 .original-price {
@@ -374,6 +374,6 @@ export default {
 
 .action-btn.add-cart {
     color: #fff;
-    background-color: var(--primary-color, #ff6b81);
+    background-color: var(--primary-color, #C41E3A);
 }
 </style>

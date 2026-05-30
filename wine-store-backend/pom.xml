@@ -12,11 +12,11 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.flowerstore</groupId>
-    <artifactId>flower-store-backend</artifactId>
+    <groupId>com.winestore</groupId>
+    <artifactId>wine-store-backend</artifactId>
     <version>1.0.0</version>
-    <name>flower-store-backend</name>
-    <description>鲜花店后端系统</description>
+    <name>wine-store-backend</name>
+    <description>卡歌酒水商城后端系统</description>
 
     <properties>
         <java.version>1.8</java.version>

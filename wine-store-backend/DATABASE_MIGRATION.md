@@ -21,7 +21,7 @@ source src/main/resources/sql/migration_add_password.sql
 #### 方式二：手动执行SQL
 
 ```sql
-USE `flower_store`;
+USE `wine_store`;
 
 -- 添加password字段
 ALTER TABLE `t_user` 
@@ -35,7 +35,7 @@ ADD INDEX `idx_phone` (`phone`);
 #### 方式三：使用MySQL客户端工具
 
 1. 打开Navicat、DBeaver或其他MySQL客户端工具
-2. 连接到`flower_store`数据库
+2. 连接到`wine_store`数据库
 3. 找到`t_user`表
 4. 添加新字段：
    - 字段名：`password`
@@ -49,7 +49,7 @@ ADD INDEX `idx_phone` (`phone`);
 执行以下SQL验证字段是否添加成功：
 
 ```sql
-USE `flower_store`;
+USE `wine_store`;
 
 -- 查看表结构
 DESC t_user;
@@ -73,7 +73,7 @@ DESC t_user;
 
 1. **备份数据库**：在执行迁移前，请先备份数据库
    ```bash
-   mysqldump -u root -p flower_store > flower_store_backup.sql
+   mysqldump -u root -p wine_store > wine_store_backup.sql
    ```
 
 2. **生产环境**：如果是生产环境，建议在非高峰期执行迁移
@@ -85,7 +85,7 @@ DESC t_user;
 ### 相关变更
 
 - 数据库表：`t_user`
-- 实体类：`com.flowerstore.entity.User`
+- 实体类：`com.winestore.entity.User`
 - 影响功能：
   - ✅ 用户密码登录
   - ✅ 用户注册
@@ -96,7 +96,7 @@ DESC t_user;
 如需回滚此次迁移：
 
 ```sql
-USE `flower_store`;
+USE `wine_store`;
 
 -- 删除password字段
 ALTER TABLE `t_user` DROP COLUMN `password`;

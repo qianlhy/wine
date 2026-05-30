@@ -386,7 +386,7 @@ export default {
     line-height: 70rpx;
     text-align: center;
     font-size: 28rpx;
-    color: var(--primary-color, #ff6b81);
+    color: var(--primary-color, #C41E3A);
 }
 
 /* 搜索历史和热门搜索样式 */
@@ -546,7 +546,7 @@ export default {
 }
 
 .price {
-    color: var(--price-color, #ff6b81);
+    color: var(--price-color, #C41E3A);
     font-weight: bold;
     font-size: 32rpx;
 }
@@ -570,7 +570,7 @@ export default {
     width: 60rpx;
     height: 60rpx;
     border-radius: 50%;
-    background-color: var(--primary-color, #ff6b81);
+    background-color: var(--primary-color, #C41E3A);
     color: #fff;
     font-size: 40rpx;
     display: flex;

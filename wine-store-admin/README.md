@@ -1,6 +1,6 @@
-# 鲜花店管理系统
+# 卡歌酒水商城管理系统
 
-基于 Vue3 + Element Plus 开发的鲜花店后台管理系统。
+基于 Vue3 + Element Plus 开发的卡歌酒水商城后台管理系统。
 
 ## 技术栈
 
@@ -50,7 +50,7 @@
 ## 项目结构
 
 ```
-flower-store-admin/
+wine-store-admin/
 ├── index.html                 # HTML入口
 ├── package.json              # 依赖配置
 ├── vite.config.js            # Vite配置

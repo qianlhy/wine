@@ -42,7 +42,7 @@ java.lang.ClassNotFoundException: javax.xml.bind.DatatypeConverter
 
 1. **使用Maven重新构建**
    ```bash
-   cd flower-store-backend
+   cd wine-store-backend
    mvn clean install
    ```
 

@@ -1,7 +1,7 @@
 <template>
   <div class="login-container">
     <div class="login-box">
-      <h2 class="login-title">鲜花店管理系统</h2>
+      <h2 class="login-title">卡歌酒水商城管理系统</h2>
       <el-form :model="loginForm" :rules="rules" ref="loginFormRef">
         <el-form-item prop="username">
           <el-input
@@ -91,7 +91,7 @@ const handleLogin = () => {
   align-items: center;
   width: 100%;
   height: 100vh;
-  background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&q=80');
+  background-image: url('https://images.unsplash.com/photo-1510812431401-41e2bd2724f3?w=1920&q=80');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -122,7 +122,7 @@ const handleLogin = () => {
 .login-title {
   text-align: center;
   margin-bottom: 30px;
-  color: #333;
+  color: #C41E3A;
   font-size: 24px;
 }
 

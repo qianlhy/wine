@@ -21,5 +21,15 @@ body {
   width: 100%;
   height: 100vh;
 }
+
+:root {
+  --el-color-primary: #C41E3A;
+  --el-color-primary-light-3: #d4566a;
+  --el-color-primary-light-5: #e07a89;
+  --el-color-primary-light-7: #ec9faa;
+  --el-color-primary-light-8: #f2b1bc;
+  --el-color-primary-light-9: #f8d3d9;
+  --el-color-primary-dark-2: #9d182e;
+}
 </style>
 

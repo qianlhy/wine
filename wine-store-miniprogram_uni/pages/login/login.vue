@@ -2,8 +2,8 @@
     <!-- pages/login/login.wxml -->
     <view class="login-container">
         <view class="login-header">
-            <image class="logo" src="https://img1.baidu.com/it/u=3937158862,3439944525&fm=253&app=138&f=JPEG?w=800&h=1067" mode="aspectFit"></image>
-            <text class="title">欢迎来到鲜花铺子</text>
+            <image class="logo" src="https://images.unsplash.com/photo-1510812431401-41e2bd2724f3?w=200" mode="aspectFit"></image>
+            <text class="title">欢迎来到卡歌酒水商城</text>
         </view>
 
         <view class="login-form">
@@ -416,7 +416,7 @@ export default {
     left: 0;
     right: 0;
     height: 500rpx;
-    background: #667eea;
+    background: #C41E3A;
     border-radius: 0 0 50% 50% / 0 0 100rpx 100rpx;
     z-index: 0;
 }
@@ -438,7 +438,7 @@ export default {
     background-color: #fff;
     border-radius: 50%;
     padding: 20rpx;
-    box-shadow: 0 10rpx 40rpx rgba(102, 126, 234, 0.3);
+    box-shadow: 0 10rpx 40rpx rgba(196, 30, 58, 0.3);
 }
 
 .title {

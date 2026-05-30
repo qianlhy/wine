@@ -1,7 +1,7 @@
 {
-  "name": "flower-store-admin",
+  "name": "wine-store-admin",
   "version": "1.0.0",
-  "description": "鲜花店管理系统",
+  "description": "卡歌酒水商城管理系统",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

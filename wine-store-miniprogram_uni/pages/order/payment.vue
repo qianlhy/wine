@@ -211,7 +211,7 @@ export default {
 
 /* 支付头部 */
 .payment-header {
-    background-color: #ff6b81;
+    background-color: #C41E3A;
     color: #fff;
     padding: 40rpx 30rpx;
     text-align: center;
@@ -315,7 +315,7 @@ export default {
 }
 
 .method-check {
-    color: #ff6b81;
+    color: #C41E3A;
     font-size: 36rpx;
     font-weight: bold;
 }
@@ -342,7 +342,7 @@ export default {
 
 .pay-btn {
     flex: 2;
-    background-color: #ff6b81;
+    background-color: #C41E3A;
     color: #fff;
     font-size: 30rpx;
 }

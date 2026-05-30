@@ -291,7 +291,7 @@ export default {
     width: 80rpx;
     height: 80rpx;
     border: 6rpx solid #f3f3f3;
-    border-top: 6rpx solid #ff6b81;
+    border-top: 6rpx solid #C41E3A;
     border-radius: 50%;
     animation: spin 1s linear infinite;
 }
@@ -315,7 +315,7 @@ export default {
 
 /* 订单状态 */
 .status-section {
-    background-color: #ff6b81;
+    background-color: #C41E3A;
     color: #fff;
     padding: 40rpx 30rpx;
 }
@@ -414,7 +414,7 @@ export default {
 
 .goods-price {
     font-size: 30rpx;
-    color: #ff6b81;
+    color: #C41E3A;
     font-weight: 500;
 }
 
@@ -453,7 +453,7 @@ export default {
 
 .copy-btn {
     margin-left: 20rpx;
-    color: #ff6b81;
+    color: #C41E3A;
     font-size: 26rpx;
 }
 
@@ -481,7 +481,7 @@ export default {
 .amount-item.total .value {
     font-size: 32rpx;
     font-weight: bold;
-    color: #ff6b81;
+    color: #C41E3A;
 }
 
 /* 底部按钮 */
@@ -509,7 +509,7 @@ export default {
 }
 
 .btn.primary {
-    background-color: #ff6b81;
+    background-color: #C41E3A;
     color: #fff;
 }
 

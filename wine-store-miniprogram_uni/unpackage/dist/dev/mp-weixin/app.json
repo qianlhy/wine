@@ -20,12 +20,12 @@
   "subPackages": [],
   "window": {
     "navigationBarTextStyle": "white",
-    "navigationBarBackgroundColor": "#6B8EDB",
-    "navigationBarTitleText": "鲜花铺子"
+    "navigationBarBackgroundColor": "#C41E3A",
+    "navigationBarTitleText": "卡歌酒水商城"
   },
   "tabBar": {
     "color": "#999999",
-    "selectedColor": "#6B8EDB",
+    "selectedColor": "#C41E3A",
     "backgroundColor": "#ffffff",
     "borderStyle": "black",
     "list": [
@@ -61,8 +61,5 @@
     }
   },
   "plugins": {},
-  "requiredBackgroundModes": [
-    "audio"
-  ],
   "usingComponents": {}
 }

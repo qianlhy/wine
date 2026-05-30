@@ -329,41 +329,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /**index.wxss**/
 .index-container {
     padding-bottom: 30rpx;
@@ -384,48 +349,6 @@
     display: flex;
     align-items: center;
     padding: 0 30rpx;
-}
-/* 音乐控制 */
-.music-control {
-    position: fixed;
-    top: 360rpx;
-    right: 20rpx;
-    z-index: 999;
-    width: 60rpx;
-    height: 60rpx;
-    background: rgba(0, 0, 0, 0.5);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-.music-icon {
-    width: 40rpx;
-    height: 40rpx;
-}
-.music-icon.playing {
-    -webkit-animation: rotate 3s linear infinite;
-            animation: rotate 3s linear infinite;
-}
-@-webkit-keyframes rotate {
-from {
-        -webkit-transform: rotate(0deg);
-                transform: rotate(0deg);
-}
-to {
-        -webkit-transform: rotate(360deg);
-                transform: rotate(360deg);
-}
-}
-@keyframes rotate {
-from {
-        -webkit-transform: rotate(0deg);
-                transform: rotate(0deg);
-}
-to {
-        -webkit-transform: rotate(360deg);
-                transform: rotate(360deg);
-}
 }
 .search-placeholder {
     color: #999;

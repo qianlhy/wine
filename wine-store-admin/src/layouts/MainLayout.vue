@@ -2,14 +2,14 @@
   <el-container class="layout-container">
     <el-aside width="200px">
       <div class="logo">
-        <h3>鲜花店管理</h3>
+        <h3>卡歌酒水商城</h3>
       </div>
       <el-menu
         :default-active="activeMenu"
         router
-        background-color="#304156"
-        text-color="#bfcbd9"
-        active-text-color="#409EFF"
+        background-color="#3d1515"
+        text-color="#e8d5d5"
+        active-text-color="#E85D5D"
       >
         <el-menu-item index="/dashboard">
           <el-icon><House /></el-icon>
@@ -100,7 +100,7 @@ const handleCommand = (command) => {
 }
 
 .el-aside {
-  background-color: #304156;
+  background-color: #3d1515;
   height: 100vh;
 }
 
@@ -111,7 +111,7 @@ const handleCommand = (command) => {
   justify-content: center;
   color: #fff;
   font-size: 18px;
-  border-bottom: 1px solid #26334a;
+  border-bottom: 1px solid #2a0f0f;
 }
 
 .el-header {

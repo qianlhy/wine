@@ -24,38 +24,38 @@ export default {
             const categories = [
                 {
                     id: 1,
-                    name: '休闲零食',
-                    icon: '/static/images/category/snack.png'
+                    name: '白酒',
+                    icon: '/static/images/category/default.png'
                 },
                 {
                     id: 2,
-                    name: '坚果炒货',
-                    icon: '/static/images/category/nuts.png'
+                    name: '红酒',
+                    icon: '/static/images/category/default.png'
                 },
                 {
                     id: 3,
-                    name: '糖果巧克力',
-                    icon: '/static/images/category/candy.png'
+                    name: '啤酒',
+                    icon: '/static/images/category/default.png'
                 },
                 {
                     id: 4,
-                    name: '饼干糕点',
-                    icon: '/static/images/category/cookie.png'
+                    name: '洋酒',
+                    icon: '/static/images/category/default.png'
                 },
                 {
                     id: 5,
-                    name: '果冻布丁',
-                    icon: '/static/images/category/jelly.png'
+                    name: '黄酒',
+                    icon: '/static/images/category/default.png'
                 },
                 {
                     id: 6,
-                    name: '膨化食品',
-                    icon: '/static/images/category/chips.png'
+                    name: '果酒',
+                    icon: '/static/images/category/default.png'
                 },
                 {
                     id: 7,
-                    name: '肉干肉脯',
-                    icon: '/static/images/category/jerky.png'
+                    name: '礼盒装',
+                    icon: '/static/images/category/default.png'
                 }
             ];
 
@@ -114,10 +114,10 @@ export default {
 <style>
 /**app.wxss**/
 page {
-    --primary-color: #6b8edb;
-    --secondary-color: #4ecdc4;
+    --primary-color: #C41E3A;
+    --secondary-color: #D4AF37;
     --text-color: #333333;
-    --price-color: #6b8edb;
+    --price-color: #C41E3A;
     --light-gray: #f7f7f7;
     --border-color: #eeeeee;
     --disabled-color: #cccccc;
@@ -308,12 +308,12 @@ page {
 }
 
 .tag-primary {
-    background-color: rgba(255, 107, 107, 0.1);
+    background-color: rgba(196, 30, 58, 0.1);
     color: var(--primary-color);
 }
 
 .tag-secondary {
-    background-color: rgba(78, 205, 196, 0.1);
+    background-color: rgba(212, 175, 55, 0.15);
     color: var(--secondary-color);
 }
 

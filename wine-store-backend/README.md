@@ -1,6 +1,6 @@
-# 鲜花店后端系统
+# 卡歌酒水商城后端系统
 
-基于 Spring Boot 2.7.18 + MySQL + MyBatis-Plus 开发的鲜花店后端系统。
+基于 Spring Boot 2.7.18 + MySQL + MyBatis-Plus 开发的卡歌酒水商城后端系统。
 
 ## 技术栈
 
@@ -16,9 +16,9 @@
 ## 项目结构
 
 ```
-flower-store-backend/
-├── src/main/java/com/flowerstore/
-│   ├── FlowerStoreApplication.java     # 启动类
+wine-store-backend/
+├── src/main/java/com/winestore/
+│   ├── WineStoreApplication.java     # 启动类
 │   ├── common/                         # 通用类
 │   │   ├── Result.java                # 统一返回结果
 │   │   └── PageResult.java            # 分页结果
@@ -66,7 +66,7 @@ flower-store-backend/
 ├── src/main/resources/
 │   ├── application.yml                 # 配置文件
 │   └── sql/
-│       └── flower_store.sql            # 数据库脚本
+│       └── wine_store.sql            # 数据库脚本
 └── pom.xml                             # Maven配置
 
 ```
@@ -121,7 +121,7 @@ flower-store-backend/
 ```yaml
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/flower_store
+    url: jdbc:mysql://localhost:3306/wine_store
     username: root
     password: 123456
 ```
@@ -145,7 +145,7 @@ file:
 ## 部署步骤
 
 ### 1. 创建数据库
-执行 `src/main/resources/sql/flower_store.sql` 脚本创建数据库和表。
+执行 `src/main/resources/sql/wine_store.sql` 脚本创建数据库和表。
 
 ### 2. 修改配置
 根据实际情况修改 `application.yml` 配置文件。
@@ -157,10 +157,10 @@ mvn clean package
 
 ### 4. 运行项目
 ```bash
-java -jar target/flower-store-backend-1.0.0.jar
+java -jar target/wine-store-backend-1.0.0.jar
 ```
 
-或者使用IDE直接运行 `FlowerStoreApplication` 主类。
+或者使用IDE直接运行 `WineStoreApplication` 主类。
 
 ### 5. 访问接口
 - 接口地址：http://localhost:8080/api

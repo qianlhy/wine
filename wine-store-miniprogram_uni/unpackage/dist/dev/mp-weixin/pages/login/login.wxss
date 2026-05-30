@@ -415,7 +415,7 @@
     left: 0;
     right: 0;
     height: 500rpx;
-    background: #667eea;
+    background: #C41E3A;
     border-radius: 0 0 50% 50% / 0 0 100rpx 100rpx;
     z-index: 0;
 }
@@ -435,7 +435,7 @@
     background-color: #fff;
     border-radius: 50%;
     padding: 20rpx;
-    box-shadow: 0 10rpx 40rpx rgba(102, 126, 234, 0.3);
+    box-shadow: 0 10rpx 40rpx rgba(196, 30, 58, 0.3);
 }
 .title {
     font-size: 36rpx;

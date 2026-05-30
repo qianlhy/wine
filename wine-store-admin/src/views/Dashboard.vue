@@ -171,19 +171,19 @@ onUnmounted(() => {
 }
 
 .stat-icon.pending {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #C41E3A 0%, #8B0000 100%);
 }
 
 .stat-icon.to-ship {
-  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  background: linear-gradient(135deg, #E85D5D 0%, #C41E3A 100%);
 }
 
 .stat-icon.shipped {
-  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
 }
 
 .stat-icon.completed {
-  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  background: linear-gradient(135deg, #A0522D 0%, #8B4513 100%);
 }
 
 .stat-info {
